@@ -12,11 +12,11 @@ Before making any big conclusions from data, we have to check if the data itself
 * **Geographic Concentration:** Among recognised police districts, **Silver Spring (3D)** accounted for **21.00%** of records.
 
 ## Visual Highlights
-*(Update the file names below to match the PNG images you saved inside `assets/`.)*
 
-![Hourly Crime Rose Chart](assets/hourly_rose_chart.png)
-![Rolling Crime Trend](assets/rolling_crime_trend.png)
-![Spatial Crime Heatmap](assets/spatial_crime_heatmap.png)
+![workflow_diagram](assets/workflow_diagram.jpg)
+![Monthly_Distribution_of_Reported_Crime_Incidents_Heatmap](assets/Monthly_Distribution_of_Reported_Crime_Incidents_Heatmap.png)
+![Hourly_Distribution_of_Crime_Incidents](assets/Hourly_Distribution_of_Crime_Incidents.png)
+![Flow_of_Reported_Crime_Incidents_Across_Place_Types](assets/Flow_of_Reported_Crime_Incidents_Across_Place_Types.png)
 
 ## What's Inside This Repository
 * `notebooks/` — Jupyter Notebook containing data inspection, cleaning checks, and exploratory visualisations.
